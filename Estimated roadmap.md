@@ -1,5 +1,3 @@
-
-### Estimated roadmap
  - [x] User Interface
  - [x] Refactor code for a convenient extension by modules
  - [x] Implement module (file launcher)
