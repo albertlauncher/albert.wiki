@@ -1,19 +1,34 @@
- - [x] User Interface
+v0.1:
+ - [x] Basic user interface
  - [x] Refactor code for a convenient extension by modules
  - [x] Implement module (file launcher)
  - [x] Implement module (application launcher)
  - [x] Implement module (web-search)
+
+v0.2:
  - [x] Implement module (calculator)
  - [x] Implement module (bookmarks)
- - [ ] Implement module (terminal apps)
- - [ ] Implement module (system control)
+
+v0.3:
  - [x] Implement serialization of indizes
+
+v0.4:
  - [x] Implement configurability of search algorithms.
  - [x] Implement search algorithms. (Prefixmatch any word)
  - [x] Implement search algorithms. (Fuzzy)
- - [ ] Keep track of indizes using inotify
- - [ ] Implement module (contacts)
+
+v0.5 (current testing):
  - [x] Add configuration widget to configure the modules
- - [ ] Find an idea on how to implement fancy submodules(ssh 'host', mail 'someone')
- - [ ] Animate geometry changes
  - [x] Make UI customizable
+ - [ ] Add at least 2 new themes
+
+v0.6:
+ - [ ] Firefox bookmarks
+
+TODO:
+ - [ ] Implement module (contacts)
+ - [ ] Find an idea on how to implement fancy submodules(ssh 'host', mail 'someone')
+ - [ ] Implement module (terminal apps)
+ - [ ] Implement module (system control)
+ - [ ] Keep track of indizes using inotify
+ - [ ] Animate geometry changes
