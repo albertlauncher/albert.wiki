@@ -23,12 +23,23 @@ v0.5 (current testing):
  - [ ] Add at least 2 new themes
 
 v0.6:
+ - [ ] Make mod-Actions configurable
+ - [ ] Command history
+
+v0.7:
+ - [ ] Implement module (system control)
+
+v0.8:
  - [ ] Firefox bookmarks
 
-TODO:
- - [ ] Implement module (contacts)
- - [ ] Find an idea on how to implement fancy submodules(ssh 'host', mail 'someone')
- - [ ] Implement module (terminal apps)
- - [ ] Implement module (system control)
+v0.9:
  - [ ] Keep track of indizes using inotify
+
+v0.10:
+ - [ ] Support customizable aliases for applications
+ - [ ] Find an idea on how to implement fancy submodules(ssh 'host', mail 'someone')
+
+Planned:
+ - [ ] Implement module (contacts)
+ - [ ] Implement module (terminal apps)
  - [ ] Animate geometry changes
