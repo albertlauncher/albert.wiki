@@ -20,7 +20,7 @@ v0.4:
 v0.5 (current testing):
  - [x] Add configuration widget to configure the modules
  - [x] Make UI customizable
- - [ ] Add at least 2 new themes
+ - [x] Provide proof-of-concept themes
 
 v0.6:
  - [ ] Make mod-Actions configurable
