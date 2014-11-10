@@ -17,13 +17,15 @@ v0.4:
  - [x] Implement search algorithms. (Prefixmatch any word)
  - [x] Implement search algorithms. (Fuzzy)
 
-v0.5 (current testing):
+v0.5 (current master):
  - [x] Add configuration widget to configure the modules
  - [x] Make UI customizable
  - [x] Provide proof-of-concept themes
+ - [x] Make actions modifiable
+ - [x] Show action modifications in the list
 
-v0.6:
- - [ ] Make mod-Actions configurable
+v0.6 (current testing):
+ - [x] Make action modifications configurable
  - [ ] Command history
 
 v0.7:
