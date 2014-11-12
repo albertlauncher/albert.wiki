@@ -17,25 +17,25 @@ v0.4:
  - [x] Implement search algorithms. (Prefixmatch any word)
  - [x] Implement search algorithms. (Fuzzy)
 
-v0.5 (current master):
+v0.5:
  - [x] Add configuration widget to configure the modules
  - [x] Make UI customizable
  - [x] Provide proof-of-concept themes
  - [x] Make actions modifiable
  - [x] Show action modifications in the list
 
-v0.6 (current testing):
+v0.6 (current master):
  - [x] Make action modifications configurable
- - [ ] Command history
+ - [x] Command history
 
-v0.7:
- - [ ] Implement module (system control)
+v0.7 (current testing):
+ - [ ] Keep track of indizes using inotify
 
 v0.8:
  - [ ] Firefox bookmarks
 
 v0.9:
- - [ ] Keep track of indizes using inotify
+ - [ ] Implement module (system control)
 
 v0.10:
  - [ ] Support customizable aliases for applications
