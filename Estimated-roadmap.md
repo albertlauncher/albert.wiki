@@ -29,9 +29,10 @@ v0.6 (current master):
  - [x] Command history
 
 v0.7 (current testing):
- - [ ] Keep track of indizes using inotify
+ - [ ] Implement plugins
 
 v0.8:
+ - [ ] Keep track of indizes using inotify
  - [ ] Firefox bookmarks
 
 v0.9:
