@@ -1,8 +1,14 @@
+If you wish to contribute you are free to do so, but _**please contact me first**_. I really hate to reject pull requests, but according to the goals, I can only accept code that is clear, efficient and readable so I am willing to maintain it. My requirements are not even close to those of _syncthing_, but everytime I reject a pull request I think of [this](http://docs.syncthing.net/dev/intro.html#why-are-you-being-so-hard-on-my-pull-request).
 
 ## How to contribute
 
-If you wish to contribute you are free to do so. Put *please* contact me first. I really hate to reject pull request, but according to the goals I really can only accept code that is clear, efficient and readable so I am willing to maintain it. My requirements are not even close to those of syncthing, but everytime I reject a pull request I think of [this](http://docs.syncthing.net/dev/intro.html#why-are-you-being-so-hard-on-my-pull-request)
+Generally this is pretty straight forward: Fork the repository, push your (tested) changes to the fork and finally [send me a pull request](https://help.github.com/articles/using-pull-requests/). There may occur tons of problems, but covering all of them would go beyond the scope of this wiki. Contact me in case of problems.
 
+## How to create extensions
+To create a new extension copy the template extension and adjust the extension to your liking. Further you have to adjust the values in `metadata.json` and `CmakeLists.txt`. Pretty easy, however there are some caveats: Your extension must have a unique id; set it in `metadata.json`. To keep the code readable the main class of the extension is called `Extension` and if the extension returns an configuration widget it shall be called `ConfigWidget`. Your code will run either way, but the intention is to unify the filenames of the plugins. This would implicitly lead to naming conflicts, therefor all classes of an extensions live in a dedicated namespace. Remember to define the namesspace in the `*.ui` files, too. Thats it 
 ## What to contribute
-## Albert goals
-The goals for developers are an extension of the general goals form a user point of view: The code you commit has to fulfill the the following requirements: Usability (Reusability) and beauty (readability), performance(efficiency) and extensability. It is written in C++ and based on the Qt framework. blablalabla
+If you want to add functionality, write an extension. If you want to make changes to the core start a discussion first. For this contact me. Preferably by IRC to give others a chance to join the discussion, otherwise by mail at <myusername>@gmail.com.
+
+## Albert development goals
+The code you commit has to fulfill the the following requirements in that order: Maintainability, Readability and efficiency. Commenting your code is mandatory uncommented code will be rejected.
+
