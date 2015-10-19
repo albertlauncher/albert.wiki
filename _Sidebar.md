@@ -1,6 +1,6 @@
 ### NAVIGATION
 
-* Welcome
+* [Welcome](https://github.com/ManuelSchneid3r/albert/wiki#welcome-to-albert)
 
 ### For users
 * How to install albert
