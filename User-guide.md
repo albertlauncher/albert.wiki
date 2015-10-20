@@ -10,6 +10,12 @@ Currently albert is not in any of the major repositories. At least some user rep
 yaourt albert
 ```
 
+**Fedora ([rabin-io](https://github.com/rabin-io) copr repo)**
+```
+dnf copr enable rabiny/albert
+dnf install albert
+```
+
 **Ubuntu (Thanks to [flexiondotorg](https://github.com/flexiondotorg))**
 ```
 sudo apt-add-repository ppa:flexiondotorg/albert
