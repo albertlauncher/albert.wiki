@@ -24,13 +24,22 @@ sudo apt-get install albert
 ```
 
 ### Building and installing albert from sources
-Building from sources is the least convenient, but most flexible way. The build process is trivial, but you have to manage the dependencies on your own. To install the dependencies check the next section. To build and install albert use the following commands:
+
+Building from sources is the least convenient, but most flexible way. The build process is trivial, but you have to manage the dependencies on your own. Before you can start building albert you need some libraries. Basically the required libraries comprise the [Qt Essentials](http://doc.qt.io/qt-5/qtmodules.html#qt-essentials) since this is a Qt project, [Qt X11 Extras](doc.qt.io/qt-5/qtx11extras-index.html) for Hotkey on Linux and [muparser](http://muparser.beltoforion.de/) for the calculator. [Qt Svg](http://doc.qt.io/qt-5/qtsvg-index.html) is optional but highly recommended, since it is needed to display svg images. A C++ compiler and CMake is needed to build albert. Here are some hints for the package names on some operating systems:
+
+**Arch Linux**    
+`sudo pacman -S --needed gcc cmake qt5-base qt5-x11extras qt5-svg muparser`
+		
+**Ubuntu 14.04 and newer**    
+`sudo apt-get install g++ cmake qtbase5-dev libqt5x11extras5-dev libqt5svg5 libmuparser-dev`
+
+To build and install albert use the following commands:
 ```
 cmake . -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release
 make
 sudo make install
 ```
-If you intent to report issues it may be of use to chose the `CMAKE_BUILD_TYPE=Debug`. This will make the binary print more verbose error messages.
+If you intent to report issues it may be of use to chose the `CMAKE_BUILD_TYPE=Debug`. This will make the binary print more verbose error messages. Depending on 
 
 ## How to use albert
 The use of albert is as a launcher is though to be. The launcher is shown with the hotkey. Since a launcher without hotkey is useless, you will be forced to set it on first start. If the launcher is visible, you can type queries, which are handled by the enabled extensions. The matches are shown in a list below the input line. You can use the traditional ways to navigate in the list to browse and finally activate the matches. Currently there are the following keys and keycombinations available:
