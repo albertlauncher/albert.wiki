@@ -25,13 +25,19 @@ sudo apt-get install albert
 
 ### Building and installing albert from sources
 
-Building from sources is the least convenient, but most flexible way. The build process is trivial, but you have to manage the dependencies on your own. Before you can start building albert you need some libraries. Basically the required libraries comprise the [Qt Essentials](http://doc.qt.io/qt-5/qtmodules.html#qt-essentials) since this is a Qt project, [Qt X11 Extras](doc.qt.io/qt-5/qtx11extras-index.html) for Hotkey on Linux and [muparser](http://muparser.beltoforion.de/) for the calculator. [Qt Svg](http://doc.qt.io/qt-5/qtsvg-index.html) is optional but highly recommended, since it is needed to display svg images. A C++ compiler and CMake is needed to build albert. Here are some hints for the package names on some operating systems:
+Building from sources is the least convenient, but most flexible way. The build process is trivial, but you have to manage the dependencies on your own. Before you can start building albert you need some libraries. Since there are a lot of known bugs stemming from Qt itself, Qt 5.3 is the least supported version (this may raise in future!). Generally albert will compile from above 5.1, but there are no workarounds for known bugs caused by Qt below 5.3.
+
+#### Requirements
+
+Basically the required libraries comprise the [Qt Essentials](http://doc.qt.io/qt-5/qtmodules.html#qt-essentials) since this is a Qt project, [Qt X11 Extras](doc.qt.io/qt-5/qtx11extras-index.html) for Hotkey on Linux and [muparser](http://muparser.beltoforion.de/) for the calculator. [Qt Svg](http://doc.qt.io/qt-5/qtsvg-index.html) is optional but highly recommended, since it is needed to display svg images.  A C++ compiler and CMake is needed to build albert. Here are some hints for the package names on some operating systems:
 
 **Arch Linux**    
 `sudo pacman -S --needed gcc cmake qt5-base qt5-x11extras qt5-svg muparser`
 		
 **Ubuntu 14.04 and newer**    
 `sudo apt-get install g++ cmake qtbase5-dev libqt5x11extras5-dev libqt5svg5 libmuparser-dev`
+
+#### Compilation
 
 To build and install albert use the following commands:
 ```
