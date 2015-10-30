@@ -17,4 +17,4 @@ Obviously you did not **_install_**  albert. The installation process places the
 
 ### Can I let albert ignore certain folders?
 
-Yes. Create a file called ".albertignore" into the parent folder. Fill it with expressions you want to ignore. One per line. The ignores supports [wildcard matching](http://doc.qt.io/qt-5/qregexp.html#wildcard-matching)
+Yes. Create a file called ".albertignore" in the parent folder. Fill it with expressions you want to ignore. One per line. The ignores supports [wildcard matching](http://doc.qt.io/qt-5/qregexp.html#wildcard-matching)
