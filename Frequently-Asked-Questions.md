@@ -11,7 +11,7 @@ Unless explicitely defined by the responsible extension, albert uses the system 
 
 ###"FATAL: Stylefile not found: Standard", where is it?
 
-Obviously you did not **_install_**  albert. The installation process places the stylefiles, icons and libraries in the correct place. If you don't install albert and just run it, it will not find all of those.
+Obviously you did not **_install_**  albert. The installation process places the stylefiles, icons and libraries in the correct place. If you don't install albert and just run it, it will not find any of those.
 
 ### Can I let albert ignore certain folders?
 
