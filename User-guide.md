@@ -18,7 +18,7 @@ dnf install albert
 
 **Ubuntu (Thanks to [flexiondotorg](https://github.com/flexiondotorg))**
 ```
-sudo apt-add-repository ppa:flexiondotorg/albert
+sudo add-apt-repository ppa:flexiondotorg/albert
 sudo apt-get update
 sudo apt-get install albert
 ```
