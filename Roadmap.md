@@ -49,18 +49,19 @@ Fix stuff lost while porting:
 
 
 Planned:
-* Matchers. So that even non offline indexing extensions can match fuzzy. They should do scoring.
-* Absrtract plugin architecture. Python, JS, executables (JSON). (#13)
-* Multithreading
-* Single instance. Closes #23
-* Statistics gaining profiler.
-* Mousemoveability (input box)
-* Actioninterdependencies. E.g. open files with app actions
-* Plugin Interdependencies. https://doc-snapshots.qt.io/qtcreator-extending/extensionsystem-pluginspec.html#details
-* Hotkey refinement (XCB) - multiple independant hotkeys, qxtglobalshortcut,
-* X11Extras. Drop them. Using completeley only XCB (http://xcb.freedesktop.org/)
-* Find an idea on how to implement fancy submodules(ssh 'host', mail 'someone')
-* Keep track of indizes using inotify
+- [ ] Platform abstraction. Stacktrace
+- [ ] Matchers. So that even non offline indexing extensions can match fuzzy. They should do scoring.
+- [ ] Absrtract plugin architecture. Python, JS, executables (JSON). (#13)
+- [ ] Multithreading
+- [ ] Single instance. Closes #23
+- [ ] Statistics gaining profiler.
+- [ ] Mousemoveability (input box)
+- [ ] Actioninterdependencies. E.g. open files with app actions
+- [ ] Plugin Interdependencies. https://doc-snapshots.qt.io/qtcreator-extending/extensionsystem-pluginspec.html#details
+- [ ] Hotkey refinement (XCB) - multiple independant hotkeys, qxtglobalshortcut,
+- [ ] X11Extras. Drop them. Using completeley only XCB (http://xcb.freedesktop.org/)
+- [ ] Find an idea on how to implement fancy submodules(ssh 'host', mail 'someone')
+- [ ] Keep track of indizes using inotify
 
 Planned extensions:
 * Apps
