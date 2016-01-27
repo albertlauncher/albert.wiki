@@ -2,7 +2,7 @@
 
 Atm there is no autostart option, since this application is meant to be desktop agnostic and there is no standard way to achieve this. The most promising approach for the future is the XDG [Desktop Application Autostart Specification](http://standards.freedesktop.org/autostart-spec/autostart-spec-latest.html) but not all desktop environments do support it. Link the desktop file into your autostart directory:
 
-`ln -s /usr/share/applications/albert.desktop .config/autostart/`
+`ln -s /usr/share/applications/albert.desktop ~/.config/autostart/`
 
 ### Can I set the application albert uses to open an item?
 
