@@ -13,8 +13,7 @@ If you want to add functionality, write an extension. If you want to make change
 
 If you are willing to contribute, but have no clue what to do, check the roadmap or the TODO file in the repo. There is plenty of other things you can do aside from coding: Check and extend the wiki, test the applications and report issues, check the issues and try to help debugging albert and whatever you think you could do to make albert better. 
 
-If you just want to say thanks with a donation, you can [![Flattr this](https://button.flattr.com/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=manuelschneid3r&url=https%3A%2F%2Fgithub.com%2FManuelSchneid3r%2Falbert) or consider a donation via
-[![Donate via PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=W74BQPKPGNSNC).
+If you just want to say thanks with a donation, you can [![Flattr this](https://button.flattr.com/flattr-badge-large.png)](https://flattr.com/submit/auto?user_id=manuelschneid3r&url=https%3A%2F%2Fgithub.com%2FManuelSchneid3r%2Falbert).
 
 ## How to create extensions
 
