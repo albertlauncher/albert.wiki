@@ -13,6 +13,11 @@ Unless explicitely defined by the responsible extension, albert uses the system 
 
 Obviously you did not **_install_**  albert. The installation process places the stylefiles, icons and libraries in the correct place. If you don't install albert and just run it, it will not find any of those.
 
+In addition to that, this also can happen if the ``CMAKE_INSTALL_PREFIX`` is set to none default paths, since
+the stylefiles are then no longer at an expected path for the given environment.
+
+
+
 ### Can I let albert ignore certain folders?
 
 Yes. Create a file called ".albertignore" in the parent folder. Fill it with expressions you want to ignore. One per line. The ignores supports [wildcard matching](http://doc.qt.io/qt-5/qregexp.html#wildcard-matching).
