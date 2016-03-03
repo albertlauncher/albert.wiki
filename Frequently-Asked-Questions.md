@@ -11,12 +11,9 @@ Unless explicitely defined by the responsible extension, albert uses the system 
 
 ###"FATAL: Stylefile not found: Standard", where is it?
 
-Obviously you did not **_install_**  albert. The installation process places the stylefiles, icons and libraries in the correct place. If you don't install albert and just run it, it will not find any of those.
+Either you did not install albert or you did it in an unsupported place.
 
-In addition to that, this also can happen if the ``CMAKE_INSTALL_PREFIX`` is set to none default paths, since
-the stylefiles are then no longer at an expected path for the given environment.
-
-
+The installation process places the stylefiles, icons and libraries in the correct place. If you don't install albert and just run it, it will not find any of those. In addition to that, this also can happen if the ``CMAKE_INSTALL_PREFIX`` is set to a weird path. `cmake install` [places](https://github.com/ManuelSchneid3r/albert/blob/master/src/application/CMakeLists.txt#L77) the theme files into ${CMAKE_INSTALL_PREFIX}/share/albert/themes. Albert [searches](https://github.com/ManuelSchneid3r/albert/blob/master/src/application/mainwidget/mainwidget.cpp#L162) for theme files in [QStandardPaths::AppDataLocation](http://doc.qt.io/qt-5/qstandardpaths.html#StandardLocation-enum). At least one of them has to match or albert will not find any themes. Common prefixes are `/usr/local`(default), `/usr` or `$HOME/.local`
 
 ### Can I let albert ignore certain folders?
 
