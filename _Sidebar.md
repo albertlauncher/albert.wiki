@@ -7,5 +7,5 @@
 * [Developer guide](https://github.com/ManuelSchneid3r/albert/wiki/Developer-guide)
     * [How to contribute](https://github.com/ManuelSchneid3r/albert/wiki/Developer-guide#how-to-contribute)
     * [How to create extensions](https://github.com/ManuelSchneid3r/albert/wiki/Developer-guide#how-to-create-extensions)
-* [Roadmap](https://github.com/ManuelSchneid3r/albert/wiki/Roadmap)
+* [State of the project](https://github.com/ManuelSchneid3r/albert/wiki/State-of-the-project)
 * [FAQ](https://github.com/ManuelSchneid3r/albert/wiki/Frequently-Asked-Questions)
