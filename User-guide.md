@@ -16,9 +16,9 @@ dnf copr enable rabiny/albert
 dnf install albert
 ```
 
-**Ubuntu (Thanks to [flexiondotorg](https://github.com/flexiondotorg))**
+**Ubuntu (Thanks to [webupd8](http://www.webupd8.org/))**
 ```
-sudo add-apt-repository ppa:flexiondotorg/albert
+sudo add-apt-repository ppa:nilarimogard/webupd8
 sudo apt-get update
 sudo apt-get install albert
 ```
