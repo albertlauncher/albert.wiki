@@ -28,3 +28,7 @@ This is what albert tells you, if the X11 window system refused to register the 
 ### Albert does not display the icons correctly
 
 Qt icon lookup is heavily buggy. Atm there are multiple problems. In pre 5.4 versions the lookup was not implemented correctly and icons were just not found. An other source of problems is the qt5-svg library. It is specified as optional dependency, since albert does not strictly need it to run, but the lookup does not check if svg icons are even supported and may return icons that qt is not able to display. If you encounter missing icons try installing libqt5-svg. libqt5-svg will be a non optional dependency in versions greater than 8.0. 
+
+### Albert does not display some applications
+
+The [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/) defines which applications shall be shown. If the desktop entry contains the key value pair `NoDisplay=true`, the application will not be shown. Further the keys `OnlyShowIn` and `NotShowIn` define which desktop environments should (not) show the desktop entry. The values are compared to the environment variable $XDG_CURRENT_DESKTOP.
