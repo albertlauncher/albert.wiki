@@ -10,7 +10,7 @@ If you wish to contribute you are free to do so. Due to problems in the past I t
 2. Open an issue.
 3. Make clear that you are willing to work on the issue.
 4. [Create an extension](https://github.com/ManuelSchneid3r/albert/wiki/Developer-guide/_edit#how-to-create-extensions).
-5. Send a PR.
+9. Send a PR to the branch of the milestone the issue is assigned to.
 6. Be happy about the pull.
 
 ###For changes to the core:
@@ -23,7 +23,7 @@ If you wish to contribute you are free to do so. Due to problems in the past I t
 6. Work on the issue.
 7. Reflect on the implementation. If you have doubts it fulfills 4 go back to 3.
 8. Test it. Not realworld testing, but use it a few days yourself.
-9. Send a PR.
+9. Send a PR to the branch of the milestone the issue is assigned to.
 10. Be happy about the pull.
 
 This way I will be notified we can talk about it and nobody will be angry because its PR has been rejected. Further there will not be several people working on the same issue. I really hate to reject pull requests, but according to the goals, I can only accept code that is well designed, documented, clear, and readable etc. My requirements are not even close to those of _syncthing_, but every time I reject a pull request I think of [this](http://docs.syncthing.net/dev/intro.html#why-are-you-being-so-hard-on-my-pull-request).
