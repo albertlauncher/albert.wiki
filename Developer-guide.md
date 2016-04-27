@@ -17,7 +17,7 @@ If you wish to contribute you are free to do so. Due to problems in the past I t
 
 1. _**Do absolutely not implement stuff and send a PR!** In 99,9% of the cases it will be rejected_.
 2. Open an issue.
-3. Discuss if the issue is reasonable. Use [IRC](https://img.shields.io/badge/IRC-%23albertlauncher-blue.svg?style=flat-square) if it has to be interactive.
+3. Discuss if the issue is reasonable. Use [IRC](https://kiwiirc.com/client/irc.freenode.net/#albertlauncher) if it has to be interactive.
 4. Discuss and find the most suitable and best designed approach to implement.
 5. Make clear that you are willing to work on the issue.
 6. Work on the issue.
