@@ -27,7 +27,9 @@ This is what albert tells you, if the X11 window system refused to register the 
 
 ### Icons are not displayed correctly
 
-Qt icon lookup is heavily buggy. Atm there are multiple problems. In pre 5.4 versions the lookup was not implemented correctly and icons were just not found. An other source of problems is the qt5-svg library. It is specified as optional dependency, since albert does not strictly need it to run, but the lookup does not check if svg icons are even supported and may return icons that qt is not able to display. If you encounter missing icons try installing libqt5-svg. libqt5-svg will be a non optional dependency in versions greater than 8.0. 
+Before you submit an issue:
+* make sure you have libqt5-svg installed.
+* make sure Qt has the correct icon theme set. This is cumbersome, verify it by checking other qt apps, e.g. virtualbox or vlc.
 
 ### Some applications are not shown
 
