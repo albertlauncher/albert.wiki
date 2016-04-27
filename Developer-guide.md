@@ -1,4 +1,4 @@
-This project is not even close to what I want it to be. I'd like like to invite anyone to be part of the development. Generally this is pretty straight forward: Fork the repository, push your (tested) changes to the fork and finally [send a pull request](https://help.github.com/articles/using-pull-requests/). There may occur tons of problems, but covering all of them would go beyond the scope of this wiki. Contact me in case of problems.
+This project is not even close to what I want it to be. I'd like like to invite anyone to be part of the development. Generally this is pretty straight forward: [Fork the repository](https://help.github.com/articles/fork-a-repo/), push your (tested) changes to the fork and finally [send a pull request](https://help.github.com/articles/using-pull-requests/). There may occur tons of problems, but covering all of them would go beyond the scope of this wiki. Contact me in case of problems.
 
 ## How to contribute
 
