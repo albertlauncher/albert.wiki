@@ -1,7 +1,6 @@
 ##Planned work
 - [ ] Platform abstraction. Stacktrace
 - [ ] Multithreading
-- [ ] Single instance. Closes #23
 - [ ] Statistics gaining profiler.
 - [ ] Actioninterdependencies. E.g. open files with app actions
 - [ ] Plugin Interdependencies. https://doc-snapshots.qt.io/qtcreator-extending/extensionsystem-pluginspec.html#details
@@ -16,11 +15,14 @@
 - [ ] [core] Plain executable integration
 - [ ] [core] Python integration (#13)
 
-###v0.8.9:
+###v0.8.10:
 - [ ] [core/ui/api] Actionmodifiers
 
-###v0.8.8:
+###v0.8.9:
 - [ ] [util] Refine indexing and search. (Index, search, scoring, matchers)
+
+###v0.8.8:
+- [x] Single instance.
 
 ###v0.8:
 - [x] [api] Triggers: Extensions can request to be the sole extension to be run
