@@ -30,6 +30,8 @@ This way I will be notified we can talk about it and nobody will be angry becaus
 
 If you are willing to contribute, but have no clue what to do, check the [state of the project](https://github.com/ManuelSchneid3r/albert/wiki/State-of-the-project). There is plenty of other things you can do aside from coding: Check and extend the wiki, test the applications and report issues, check the issues and try to help debugging and whatever you think you could do to make albert better.
 
+One common problem is bugtracking on remote problems. I estimate this to be ober 95% of the time spent to fix a reported bug. You could volunteer to just find out the exact technical problem poeple report in their issues. E.g. by checking peoples coredump or reproducing their issue and finding out where the malicius code is. You would not even have to code. Just contact me. 
+
 ## How to create extensions
 
 1. Copy the template extension using the [script](https://github.com/ManuelSchneid3r/albert/blob/master/src/plugins/create_plugin.sh).
