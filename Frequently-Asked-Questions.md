@@ -17,7 +17,7 @@ The installation process places the stylefiles, icons and libraries in the corre
 
 ### Can I let albert ignore certain folders?
 
-Yes. Create a file called ".albertignore" in the parent folder. Fill it with expressions you want to ignore. One per line. The ignores supports [wildcard matching](http://doc.qt.io/qt-5/qregexp.html#wildcard-matching).
+Yes. Create a file called ".albertignore" in the folder that contains the file you want to ignore. Fill it with the filenames you want to ignore. One per line. The ignores supports [wildcard matching](http://doc.qt.io/qt-5/qregexp.html#wildcard-matching).
 
 ### "Error. \<Key-xxx\> could not be registered." 
 
