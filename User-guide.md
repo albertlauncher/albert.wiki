@@ -29,7 +29,7 @@ Building from sources is the least convenient, but most flexible way. The build 
 
 #### Requirements
 
-Basically the required libraries comprise the [Qt Essentials](http://doc.qt.io/qt-5/qtmodules.html#qt-essentials), since this is a Qt project, [Qt X11 Extras](doc.qt.io/qt-5/qtx11extras-index.html) for Hotkey on Linux, [Qt Svg](http://doc.qt.io/qt-5/qtsvg-index.html)for svg rendering and [muparser](http://muparser.beltoforion.de/) for the calculator. A C++ (minimum C++11) compiler and CMake (>=2.8.11) is needed to build albert. Here are some hints for the package names on some operating systems:
+Basically the required libraries comprise the [Qt Essentials](http://doc.qt.io/qt-5/qtmodules.html#qt-essentials), since this is a Qt project, [Qt X11 Extras](doc.qt.io/qt-5/qtx11extras-index.html) for Hotkey on Linux, [Qt Svg](http://doc.qt.io/qt-5/qtsvg-index.html) for svg rendering and [muparser](http://muparser.beltoforion.de/) for the calculator. A C++ (minimum C++11) compiler and CMake (>=2.8.11) is needed to build albert. Here are some hints for the package names on some operating systems:
 
 **Arch Linux**    
 `sudo pacman -S --needed gcc cmake qt5-base qt5-x11extras qt5-svg muparser`
@@ -45,15 +45,17 @@ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release
 make
 sudo make install
 ```
-If you intent to report issues it may be of use to chose the `CMAKE_BUILD_TYPE=Debug`. This will make the binary print more verbose error messages. Depending on 
+If you intent to report issues, it may be of use to chose the `CMAKE_BUILD_TYPE=Debug`. This will make the binary print more verbose error messages.
 
 ## How to use albert
-The use of albert is as a launcher is though to be. The launcher is shown with the hotkey. Since a launcher without hotkey is useless, you will be forced to set it on first start. If the launcher is visible, you can type queries, which are handled by the enabled extensions. The matches are shown in a list below the input line. You can use the traditional ways to navigate in the list to browse and finally activate the matches. Currently there are the following keys and keycombinations available:
+The use of albert is as a launcher is thought to be. The launcher is shown with the hotkey. If the launcher is visible, you can type queries, which are handled by the enabled extensions. The matches are shown in a list below the input line. You can use the common way to navigate in the list to browse and finally activate the matches. Currently there are the following keys and keycombinations available:
 
 Key  | Action
 ------------- | -------------
-Tab  | Show/hide alternative actions for the item
-Alt+F4 | Quit albert
-Alt+, | Show the settings dialog
-Arrow Up | If no item is selected, iterate over the recent queries
-Enter | Activate the selected item
+<kbd>Esc</kbd> | Hide Albert
+<kbd>Tab</kbd>  | Show/hide alternative actions for the item
+<kbd>Enter</kbd> | Activate the selected item
+<kbd>Ctrl</kbd>+<kbd>,</kbd><br><kbd>Alt</kbd>+<kbd>,</kbd> | Show the settings dialog
+<kbd>⬆</kbd>,<kbd>⬇</kbd>,<br><kbd>PgUp</kbd>,<kbd>PgDn</kbd>,<br><kbd>Home</kbd>,<kbd>End</kbd> | Navigation. If the first item is selected, <kbd>⬆</kbd> iterates though the query history.
+<kbd>Ctrl</kbd>+<kbd>⬆</kbd><br><kbd>Ctrl</kbd>+<kbd>⬇</kbd> | Navigate in query history
+<kbd>Alt</kbd>+<kbd>F4</kbd> | Quit albert
