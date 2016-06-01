@@ -9,3 +9,4 @@
     * [How to create extensions](https://github.com/ManuelSchneid3r/albert/wiki/Developer-guide#how-to-create-extensions)
 * [State of the project](https://github.com/ManuelSchneid3r/albert/wiki/State-of-the-project)
 * [FAQ](https://github.com/ManuelSchneid3r/albert/wiki/Frequently-Asked-Questions)
+* [By users for users](https://github.com/ManuelSchneid3r/albert/wiki/By-users-for-users)
