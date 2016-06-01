@@ -15,7 +15,7 @@ If you wish to contribute you are free to do so. Due to problems in the past I t
 
 ###For changes to the core:
 
-1. _**Do absolutely not implement stuff and send a PR!** In 99,9% of the cases it will be rejected_.
+1. _**Do absolutely not just implement stuff and send a PR!** In 99,9% of the cases it will be rejected_.
 2. Open an issue.
 3. Discuss if the issue is reasonable. Use [IRC](https://kiwiirc.com/client/irc.freenode.net/#albertlauncher) if it has to be interactive.
 4. Discuss and find the most suitable and best designed approach to implement.
