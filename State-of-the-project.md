@@ -1,11 +1,11 @@
 ## Roadmap
-- [ ] Platform abstraction. Stacktrace
-- [ ] Statistics gaining profiler.
-- [ ] Actioninterdependencies. E.g. open files with app actions
-- [ ] Plugin Interdependencies. https://doc-snapshots.qt.io/qtcreator-extending/extensionsystem-pluginspec.html#details
-- [ ] Hotkey refinement (XCB) - multiple independant hotkeys, qxtglobalshortcut,
-- [ ] X11Extras. Drop them. Using completeley only XCB (http://xcb.freedesktop.org/)
-- [ ] Keep track of indizes using inotify
+- [ ] [core] Platform abstraction. Stacktrace
+- [ ] [core] Statistics gaining profiler.
+- [ ] [core] Actioninterdependencies. E.g. open files with app actions
+- [ ] [core] Plugin Interdependencies. https://doc-snapshots.qt.io/qtcreator-extending/extensionsystem-pluginspec.html#details
+- [ ] [core] Hotkey refinement (XCB) - multiple independant hotkeys, qxtglobalshortcut,
+- [ ] [core] X11Extras. Drop them. Using completeley only XCB (http://xcb.freedesktop.org/)
+- [ ] [ext] Keep track of indizes using inotify
 - [ ] [core] Abstract plugin architecture
 - [ ] [core] Plain executable integration
 - [ ] [core] Python integration (#13)
@@ -16,7 +16,7 @@
 - [ ] [core] Multithreading
 
 ###v0.8:
-- [x] Single instance.
+- [x] [core] Single instance
 - [x] [api] Triggers: Extensions can request to be the sole extension to be run
 - [x] [core/ui/api] Detailsview with actions
 - [x] [core] Naive way to detect the major problem of #12
