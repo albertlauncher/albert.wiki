@@ -10,3 +10,4 @@
 * [State of the project](https://github.com/ManuelSchneid3r/albert/wiki/State-of-the-project)
 * [FAQ](https://github.com/ManuelSchneid3r/albert/wiki/Frequently-Asked-Questions)
 * [By users for users](https://github.com/ManuelSchneid3r/albert/wiki/By-users-for-users)
+* [Get in touch](https://github.com/ManuelSchneid3r/albert/wiki/Get-in-touch)
