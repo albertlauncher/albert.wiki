@@ -5,11 +5,6 @@ This short tutorial explains how to to start Albert launcher with the Windows (a
 
 Without tinkering on the default key mapping of the given desktop environment (e.g. MATE or LXDE) the application  ksuperkey could be utilized for a sort of meta key mapping which offers the desired result on an easy way:
 
-Hi there,
-Due to the fact that I am used to start a launcher with the Windows (aka Super, Super_L, Meta) key from my habits on Windows 7 or KDE I wanted to have the same with Albert.
-
-Without tinkering on the default key mapping of my desktop environment (e.g. MATE or LXDE) I use ksuperkey for a sort of meta key mapping which offers me the desired result on an easy way:
-
 1. Read “[Who Says Penguins Can't Fly?](https://blog.hanschen.org/2015/08/26/ksuperkey-0-4-released/)”, an introduction to ksuperkey 0.4.
 
 2. Install ksuperkey from a repo of your Linux distribution. For Ubuntu derivatives use [Eugene Mikhantiev Launchpad PPA for ksuperkey](https://launchpad.net/~mehanik/+archive/ubuntu/ksuperkey).
