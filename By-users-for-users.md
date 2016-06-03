@@ -3,7 +3,12 @@ This is an unofficial place where users can add stuff like tips & tricks or work
 ### Launch Albert via single Super/Meta/Windows key: an easy workaround
 This short tutorial explains how to to start Albert launcher with the Windows (aka Super, Super_L, Meta) key as you might be used to from your Windows, Gnome 3 or KDE experiences.
 
-Without tinkering on the default key mapping of the given desktop environment (e.g. MATE or LXDE) the application  ksuperkey could be utilized for a sort of meta key mapping which offers the desired result on an easy way:
+The purpose:
+* having Albert launched with just one key: the Super/Meta/Windows key
+* no tinkering in the default key mapping of the desktop environment (e.g. MATE, LXDE, KDE, etc.)
+* easy to apply and use even for not so tech savvy users 
+
+Without tinkering on the default key mapping of the given desktop environment  the application  ksuperkey could be utilized for a sort of meta key mapping which offers the desired result on an easy way:
 
 1. Read “[Who Says Penguins Can't Fly?](https://blog.hanschen.org/2015/08/26/ksuperkey-0-4-released/)”, an introduction to ksuperkey 0.4.
 
