@@ -26,4 +26,4 @@ Some remarks:
 - For the German speaking audience, there is a good explanation of ksuperkey on the wiki of [ubuntuusers.de](https://wiki.ubuntuusers.de/KSuperkey/). 
 - As for as as it could be observed ksuperkey does not interfere with any of the default key mapping of a desktop environment
 
-*** Last edited on July 3rd, 2016 ***
+###### Last edited on 3rd of June, 2016.
