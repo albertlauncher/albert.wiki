@@ -22,8 +22,8 @@ Without tinkering on the default key mapping of the given desktop environment  t
 5. You may want to start kspuerkey with arguments automatically on the login to your session, so just add the command you used above , example “ksuperkey -e 'Super_L=Alt_L|space”, to the startup applications of your desktop environment.
 
 Some remarks:
-- Despite its name, ksuperkey works on non-KDE desktop environments like MATE, XFCE, LXDE, Unity, etc.
+- Despite its name, ksuperkey works on non-KDE desktop environments like MATE, XFCE, LXDE, Unity, etc..
 - For the German speaking audience, there is a good explanation of ksuperkey on the wiki of [ubuntuusers.de](https://wiki.ubuntuusers.de/KSuperkey/). 
-- As for as as it could be observed ksuperkey does not interfere with any of the default key mapping of a desktop environment
+- As far as observed ksuperkey does not interfere with any of the default key mapping of a desktop environment.
 
 ####### Tutorial last edited on 3rd of June, 2016.
