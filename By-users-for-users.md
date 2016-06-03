@@ -1,7 +1,7 @@
 This is an unofficial place where users can add stuff like tips & tricks or workarounds for known issues:
 
 #### Launch Albert via single Super/Meta/Windows key: an easy workaround
-*** Last edited on July 3rd, 2016 ***
+
 This short tutorial explains how to start Albert launcher with the Windows (aka Super, Super_L, Meta) key as you might be used to from your Windows, Gnome 3 or KDE experiences.
 
 The purpose:
@@ -25,3 +25,5 @@ Some remarks:
 - Despite its name, ksuperkey works on non-KDE desktop environments like MATE, XFCE, LXDE, Unity, etc.
 - For the German speaking audience, there is a good explanation of ksuperkey on the wiki of [ubuntuusers.de](https://wiki.ubuntuusers.de/KSuperkey/). 
 - As for as as it could be observed ksuperkey does not interfere with any of the default key mapping of a desktop environment
+
+*** Last edited on July 3rd, 2016 ***
