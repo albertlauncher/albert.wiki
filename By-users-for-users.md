@@ -1,5 +1,17 @@
 This is an unofficial place where users can add stuff like tips & tricks or workarounds for known issues:
 
+#### Launch Albert via any key combination including Super/Meta/Windows Key+another button
+
+For users coming from Mac launchers, a common way to launch keyboard launchers is by using Super/Command/Meta/Windows+ Space.  Unfortunately, Albert will not allow you to launch with this key combination.  The easiest way to deal with these and similar binding problems is by setting up a shortcut through your desktop environment/window manager.  
+
+Users should set keyboard shortcuts to the command "albert show"
+
+For instance, in i3wm with the Super key set as the mod:
+
+    bindsym $mod+space exec --no-startup-id albert show
+
+Similar shortcut keys can be set in the keyboard shortcut menus of the major DE, such as KDE, MATE, XFCE, Gnome, etc.
+
 #### Launch Albert via single Super/Meta/Windows key: an easy workaround
 
 This short tutorial explains how to start Albert launcher with the Windows (aka Super, Super_L, Meta) key as you might be used to from your Windows, Gnome 3 or KDE experiences.
