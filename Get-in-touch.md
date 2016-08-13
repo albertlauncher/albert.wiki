@@ -9,5 +9,5 @@ If you want to start a general discussion or need support join the irc channel `
 [![Telegram news channel](https://img.shields.io/badge/news channel-telergram-0088cc.svg?style=flat)](https://telegram.me/albertlauncher)
 [![Telegram community chat](https://img.shields.io/badge/chat-telegram-0088cc.svg?style=flat)](https://telegram.me/albert_launcher_community)
 [![Join the chat at https://gitter.im/ManuelSchneid3r/albert](https://badges.gitter.im/ManuelSchneid3r/albert.svg)](https://gitter.im/ManuelSchneid3r/albert?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Chat on freenode](https://img.shields.io/badge/chat-IRC-green.svg?style=flat)](https://kiwiirc.com/client/irc.freenode.net/#albertlauncher)
+
 
