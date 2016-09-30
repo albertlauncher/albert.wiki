@@ -45,7 +45,7 @@ cmake . -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release
 make
 sudo make install
 ```
-If you intent to report issues, it may be of use to chose the `CMAKE_BUILD_TYPE=Debug`. This will make the binary print more verbose error messages.
+If you intend to report issues, choosing `CMAKE_BUILD_TYPE=Debug` during the install will make the binary print more verbose error messages.
 
 ## How to use albert
 The use of albert is as a launcher is thought to be. The launcher is shown with the hotkey. If the launcher is visible, you can type queries, which are handled by the enabled extensions. The matches are shown in a list below the input line. You can use the common way to navigate in the list to browse and finally activate the matches. Currently there are the following keys and keycombinations available:
