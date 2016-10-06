@@ -51,7 +51,9 @@ Do the following:
 * Download the [pyAdapter.py](https://github.com/idkCpp/albert/blob/external_python/src/external/pyAdapter.py)
 * Make and adjust the `ctrl` and `cmd` paths for IPC FIFOs.
 * Download the [ExtensionWrapper.py](https://github.com/idkCpp/albert/blob/external_python/src/external/ExtensionWrapper.py)
+* Make everything executable
 * Execute the wrapper with the following arguments `<module> <cmd pipe> <control pipe>`
 * Move the adapter into your `external/` directory.
 
 This should work.
+Now the wrapper runs as standalone program and gets the requests via the pipes.
