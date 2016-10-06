@@ -11,4 +11,5 @@
 * [FAQ](https://github.com/ManuelSchneid3r/albert/wiki/Frequently-Asked-Questions)
 * [By users for users](https://github.com/ManuelSchneid3r/albert/wiki/By-users-for-users)
     * [Launch Albert via single Windows/Super/Meta key](https://github.com/ManuelSchneid3r/albert/wiki/By-users-for-users#launch-albert-via-single-supermetawindows-key-an-easy-workaround)
+    * [Create Python Plugins](https://github.com/ManuelSchneid3r/albert/wiki/By-users-for-users#create-python-plugins)
 * [Get in touch](https://github.com/ManuelSchneid3r/albert/wiki/Get-in-touch)
