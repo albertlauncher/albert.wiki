@@ -34,3 +34,14 @@ Before you submit an issue:
 ### Some applications are not shown
 
 The [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/) defines which applications shall be shown. If the desktop entry contains the key value pair `NoDisplay=true`, the application will not be shown. Further the keys `OnlyShowIn` and `NotShowIn` define which desktop environments should (not) show the desktop entry. The values are compared to the environment variable $XDG_CURRENT_DESKTOP.
+
+### Can't albert diplay items of extension XYZ first?
+
+No. This is a design decision. Which items to show first is just a personal preference. So all items are treated equal per design. 
+
+However there's a genius thing that makes albert different to (most) other launchers: albert learns (and forgets) your habits as you use it. So the more often you used use albert the less often this will be a problem, since the favorite items appear in front.
+
+Albert items are sorted, by three orders in the following order: *Type of the item, usage frequency, match score*. 
+- There are three types of an item ranked as follows: Normal < Notification < Alert.
+- If items have the same type a magical algorithm™  sorts the items by your recent usage. 
+- If items have the same usage rank the match score determines which items show up first. Maybe you prefer `foo.h` over `foolish_filename.txt` when you type `foo`. Well that sort of order does not work that well atm and is subject to #163. 
