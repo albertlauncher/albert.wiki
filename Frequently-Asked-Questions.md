@@ -43,7 +43,7 @@ There may be several reasons why the extension does not behave as you might expe
  - Your desktop environment is *not* defined in `OnlyShowIn`.
  - The term you are looking for is not in one of the localized keys : Name, GenericName or Keywords.
 
-Especially the last one is often the reason why people can't find applications by their project name. Some desktops, including Gnome, decided to name their application by generic names, i.e. *gedit* is not found by this term but by *TextEditor*. Likwise *nautilus* and *Files* etc.
+Especially the last one is often the reason why people can't find applications by their project name. Some desktops, including Gnome, decided to name their application by generic names, i.e. *gedit* is not found by this term but by *TextEditor*. Likewise *nautilus* and *Files* etc.
 
 ### Can't albert diplay items of extension XYZ first?
 
