@@ -31,9 +31,19 @@ Before you submit an issue:
 * make sure you have libqt5-svg installed.
 * make sure Qt has the correct icon theme set. This is cumbersome, verify it by checking other qt apps, e.g. virtualbox or vlc.
 
-### Some applications are not shown
+### Why cant I find application XYZ?
 
-The [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/) defines which applications shall be shown. If the desktop entry contains the key value pair `NoDisplay=true`, the application will not be shown. Further the keys `OnlyShowIn` and `NotShowIn` define which desktop environments should (not) show the desktop entry. The values are compared to the environment variable $XDG_CURRENT_DESKTOP.
+Linux desktops have a concept called desktop entries.
+These are basically representations of desktop applications and describe how a particular program is to be launched, how it appears in menus, etc.
+How this works in detail is defined in the [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/).
+
+There may be several reasons why the extension does not behave as you might expect. Just to name a few reason why your cant get a match with an application:
+ - If the desktop entry contains the key value pair `NoDisplay=true`.
+ - Your desktop environment is defined in `NotShowIn`.
+ - Your desktop environment is *not* defined in `OnlyShowIn`.
+ - The term you are looking for is not in one of the localized keys : Name, GenericName or Keywords.
+
+Especially the last one is often the reason why people can't find applications by their project name. Some desktops, including Gnome, decided to name their application by generic names, i.e. *gedit* is not found by this term but by *TextEditor*. Likwise *nautilus* and *Files* etc.
 
 ### Can't albert diplay items of extension XYZ first?
 
