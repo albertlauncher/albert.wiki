@@ -45,6 +45,8 @@ There may be several reasons why the extension does not behave as you might expe
 
 Especially the last one is often the reason why people can't find applications by their project name. Some desktops, including Gnome, decided to name their application by generic names, i.e. *gedit* is not found by this term but by *TextEditor*. Likewise *nautilus* and *Files* etc.
 
+However according to the [Desktop Entry Specification](https://specifications.freedesktop.org/desktop-entry-spec/latest/) and the [XDG Base Directory Specification](https://specifications.freedesktop.org/basedir-spec/latest/) you can override this behaviour. Just copy the desktop file to your `$XDG_DATA_HOME/applications` directory and modify it to your liking. If not defined `$XDG_DATA_HOME` defaults to `$HOME/.local/share`.
+
 ### Can't albert diplay items of extension XYZ first?
 
 No. This is a design decision. Which items to show first is just a personal preference. So all items are treated equal per design. 
