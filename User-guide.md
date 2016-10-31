@@ -35,7 +35,7 @@ Basically the required libraries comprise the [Qt Essentials](http://doc.qt.io/q
 `sudo pacman -S --needed gcc cmake qt5-base qt5-x11extras qt5-svg muparser`
 		
 **Ubuntu 14.04 and newer**    
-`sudo apt-get install g++ cmake qtbase5-dev libqt5x11extras5-dev libqt5svg5-dev libmuparser-dev`
+`sudo apt-get install g++ cmake qtbase5-dev libqt5x11extras5-dev libqt5svg5-dev libqt5sql5-sqlite libmuparser-dev`
 
 #### Compilation
 
