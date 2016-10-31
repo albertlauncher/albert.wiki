@@ -51,7 +51,7 @@ However according to the [Desktop Entry Specification](https://specifications.fr
 
 No. This is a design decision. Which items to show first is just a personal preference. So all items are treated equal per design. 
 
-However there's a genius thing that makes albert different to (most) other launchers: albert learns (and forgets) your habits as you use it. So the more often you used use albert the less often this will be a problem, since the favorite items appear in front.
+However albert learns (and forgets) your habits as you use it. So the more often you use albert the less often this will be a problem, since the favorite items will appear on top.
 
 Albert items are sorted, by three orders in the following order: *Type of the item, usage frequency, match score*. 
 - There are three types of an item ranked as follows: Normal < Notification < Alert.
