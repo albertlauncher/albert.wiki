@@ -59,3 +59,32 @@ Key  | Action
 <kbd>⬆</kbd>,<kbd>⬇</kbd>,<br><kbd>PgUp</kbd>,<kbd>PgDn</kbd>,<br><kbd>Home</kbd>,<kbd>End</kbd> | Navigation. If the first item is selected, <kbd>⬆</kbd> iterates though the query history.
 <kbd>Ctrl</kbd>+<kbd>⬆</kbd><br><kbd>Ctrl</kbd>+<kbd>⬇</kbd> | Navigate in query history
 <kbd>Alt</kbd>+<kbd>F4</kbd> | Quit albert
+
+### Extensions
+
+There are a few extensions that get shipped together with the main albert core.
+
+#### MPRIS Control Center (coming with 0.8.12)
+
+This extension is for linux only. It lets you control running MPRIS-capable media players like Rhythmbox or VLC.
+Currently this extension supports the following commands:
+- Play
+- Pause
+- Next 
+- Previous
+- Stop
+
+If the media player supports the Raise method it can also be brought to front with albert.
+This may or may not work as well depending on the implementation of the Raise method within the media player.
+**But** there is no seperate entry to raise the player, this is an alternative action attached to all MPRIS-entries.
+
+#### VirtualBox
+
+This extension lets you control your VirtualBox VMs. It supports various states in which the VM can be:
+- starting/restoring/saving/stopping : All controls are disabled
+- poweroff/aborted/saved : This VM can be **started**
+- running : This VM can be **paused**, saved and stopped
+- paused : This VM can be **resumed**, saved and reset
+
+The **bold** options are the main actions that will get executed if the entry is hit. The other ones are alternative actions.
+
