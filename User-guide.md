@@ -95,3 +95,4 @@ This extension lets you control your VirtualBox VMs. It supports various states 
 
 The **bold** options are the main actions that will get executed if the entry is hit. The other ones are alternative actions.
 
+Type in the name of the VM you want to manipulate and an entry will appear.
