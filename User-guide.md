@@ -67,16 +67,19 @@ There are a few extensions that get shipped together with the main albert core.
 #### MPRIS Control Center (coming with 0.8.12)
 
 This extension is for linux only. It lets you control running MPRIS-capable media players like Rhythmbox or VLC.
+MPRIS (Media Player Remote Interfacing Specification) is a protocol that enables media players to be controlled via DBus.
 Currently this extension supports the following commands:
 - Play
 - Pause
-- Next 
+- Next
 - Previous
 - Stop
 
 If the media player supports the Raise method it can also be brought to front with albert.
 This may or may not work as well depending on the implementation of the Raise method within the media player.
 **But** there is no seperate entry to raise the player, this is an alternative action attached to all MPRIS-entries.
+
+This extension requires `libQt5DBus.so` to be installed.
 
 #### VirtualBox
 
