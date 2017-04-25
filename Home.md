@@ -1,1 +1,1 @@
-# The wiki has [moved…](https://albertlauncher.github.io/docs/home)
+# The wiki documentation has [moved…](https://albertlauncher.github.io/docs/)
