@@ -1,1 +1,1 @@
-### The documentation has [moved…](https://albertlauncher.github.io/docs/)
+### The documentation has been [moved…](https://albertlauncher.github.io/docs/)
