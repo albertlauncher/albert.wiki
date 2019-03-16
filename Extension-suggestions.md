@@ -3,3 +3,4 @@
 * Plotinus
 * Qutebrowser bookmarks
 * Vivaldi browser bookmarks
+* [1Password Integration](https://support.1password.com/command-line-getting-started/)
