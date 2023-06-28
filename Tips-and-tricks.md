@@ -18,10 +18,8 @@ echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket  # before 0.21: $HOME/.cac
 
 ### Run albert with trigger
 
-You can use the above to run albert with a trigger. Run
-
 ```bash
 albert show "trigger "
 ```
 
-You can omit the quotation marks, but your shell may trim the spaces.
+will open the running instance and set a text. You can omit the quotation marks, but your shell may trim the spaces.
