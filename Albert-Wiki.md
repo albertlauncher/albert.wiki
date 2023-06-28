@@ -2,9 +2,7 @@
 
 # Tips and tricks
 
-## Linux
-
-### Outsource hotkey handling
+## Outsource hotkey handling
 
 Some environments are problematic when it comes to hotkeys (Gnome, Wayland, etcâ€¦).  A generic solution is to let your desktop environment handle the hotkey registration. Bind the hotkey to the command you want it to run, e.g. 
 
@@ -12,7 +10,7 @@ Some environments are problematic when it comes to hotkeys (Gnome, Wayland, etcâ
 albert toggle
 ```
 
-#### Improve hotkey performance
+### Improve hotkey performance
 
 Note that this runs a new albert instance, which may take some time. Another approach is to pipe the command you want to send directly into the albert IPC socket using less heavy tools like netcat: 
 
