@@ -1,4 +1,4 @@
-Extension requests clutter the issue tracker and discussions. The intention of this list is to keep the trackers clean while allowing to vote  and discuss on the requests.
+Extension requests clutter the issues/discussions and will never be closed if nobody implements the plugin. Therefore plugin requests will be closed as wontfix and added to this list until somebody is willing to write it. 
 
 * [Plotinus](https://github.com/orgs/albertlauncher/discussions/1109)
 * [Platform specific file indexers (baloo, tracker, spotlight, …)](https://github.com/orgs/albertlauncher/discussions/1112)
