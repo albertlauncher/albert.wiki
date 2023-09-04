@@ -1,7 +1,3 @@
-
-
-# Tips and tricks
-
 ## Outsource hotkey handling
 
 Some environments are problematic when it comes to hotkeys (Gnome, Wayland, etc…).  A generic solution is to let your desktop environment handle the hotkey registration. Bind the hotkey to the command you want it to run, e.g. 
