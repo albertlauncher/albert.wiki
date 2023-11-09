@@ -27,3 +27,9 @@ albert show "trigger "
 ```
 
 will open the running instance and set a text. You can omit the quotation marks, but your shell may trim the spaces.
+
+## Useful debugging tips
+
+```
+QT_LOGGING_RULES='*.debug=true' QT_DEBUG_PLUGINS=1 albert
+```
