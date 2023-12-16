@@ -33,3 +33,9 @@ will open the running instance and set a text. You can omit the quotation marks,
 ```
 QT_LOGGING_RULES='*.debug=true' QT_DEBUG_PLUGINS=1 albert
 ```
+
+## Other useful stuff
+
+* [GitHub Release Stats](https://tooomm.github.io/github-release-stats/?username=albertlauncher&repository=albert)
+
+[![Star History Chart](https://api.star-history.com/svg?repos=albertlauncher/albert,cerebroapp/cerebro,Ulauncher/Ulauncher&type=Date)](https://star-history.com/#albertlauncher/albert&cerebroapp/cerebro&Ulauncher/Ulauncher&Date)
