@@ -12,7 +12,7 @@ Some environments are problematic when it comes to hotkeys (Gnome, Wayland, etcâ
 albert toggle
 ```
 
-### Improve hotkey performance
+### Improve hotkey latency
 
 Note that this runs a new albert instance, which may take some time. Another approach is to pipe the command you want to send directly into the albert IPC socket using less heavy tools like netcat: 
 
