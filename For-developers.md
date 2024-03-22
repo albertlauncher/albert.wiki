@@ -7,7 +7,7 @@ In all other cases increase patch.
 
 # Useful debugging tips
 
-```
+```bash
 # Enable all albert logs (incl debug)
 QT_LOGGING_RULES='albert=true' albert
 
