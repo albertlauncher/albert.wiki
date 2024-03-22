@@ -19,16 +19,10 @@ Note that this runs a new albert instance, which may take some time. Another app
 echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket  # before 0.21: $HOME/.cache/albert_socket
 ````
 
-### Run albert with trigger
+### Launch albert with trigger
 
 ```bash
 albert show "trigger "
 ```
 
 will open the running instance and set a text. You can omit the quotation marks, but your shell may trim the spaces.
-
-## Other useful stuff
-
-* [GitHub Release Stats](https://tooomm.github.io/github-release-stats/?username=albertlauncher&repository=albert)
-
-[![Star History Chart](https://api.star-history.com/svg?repos=albertlauncher/albert,cerebroapp/cerebro,Ulauncher/Ulauncher&type=Date)](https://star-history.com/#albertlauncher/albert&cerebroapp/cerebro&Ulauncher/Ulauncher&Date)
