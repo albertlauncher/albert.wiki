@@ -4,8 +4,14 @@
 # Enable all albert logs (incl debug)
 QT_LOGGING_RULES='albert*=true' albert
 
-# Be extremely verbose
-QT_LOGGING_RULES='*=true' QT_DEBUG_PLUGINS=1 albert
+# Log a particular plugin
+QT_LOGGING_RULES='albert.python*=true' albert
+
+# Be verbose
+QT_LOGGING_RULES='*=true' albert
+
+# Show plugin info
+QT_DEBUG_PLUGINS=1 albert
 ```
 
 # Best practices
