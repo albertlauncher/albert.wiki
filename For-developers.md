@@ -1,17 +1,17 @@
 # Useful debugging tips
 
 ```bash
-# Enable all albert logs (incl debug)
-QT_LOGGING_RULES='albert*=true' albert
-
-# Log a particular plugin
+# Enable all albert logs of a particular plugin
 QT_LOGGING_RULES='albert.python*=true' albert
 
-# Be verbose
+# Enable _all_ albert logs
+QT_LOGGING_RULES='albert*=true' albert
+
+# Enable _all_ logs (albert + qt)
 QT_LOGGING_RULES='*=true' albert
 
-# Show plugin info
-QT_DEBUG_PLUGINS=1 albert
+# Enable _all_ logs (albert + qt) with additional plugin debug info
+QT_LOGGING_RULES='*=true' QT_DEBUG_PLUGINS=1 albert
 ```
 
 # Best practices
