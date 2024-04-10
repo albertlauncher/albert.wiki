@@ -36,6 +36,7 @@ will open the running instance and set a text. You can omit the quotation marks,
 # Using xcb / Avoid Wayland
 
 ```bash
+# Do not set QT_QPA_PLATFORM as it will propagate to launched apps
 albert --platform xcb
 ```
 
@@ -44,7 +45,8 @@ albert --platform xcb
 Install [QGnomePlatform](https://github.com/FedoraQt/QGnomePlatform) and run albert using
 
 ```bash
-QT_QPA_PLATFORMTHEME=gnome albert
+# Do not set QT_QPA_PLATFORMTHEME as it will propagate to launched apps
+albert --platform-theme gnome
 ```
 
 ![Bildschirmfoto vom 2024-04-10 18-52-37](https://github.com/albertlauncher/albert/assets/3252315/7e80cf32-fd3d-4cf7-8340-852e7b089551)
