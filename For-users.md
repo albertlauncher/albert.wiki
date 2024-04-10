@@ -6,15 +6,21 @@ Some environments are problematic when it comes to hotkeys (Gnome, Wayland, etcâ
 albert toggle
 ```
 
-Note that this runs a new albert instance, which is relatively heavy. Another approach is to pipe the command you want to send directly into the albert IPC socket using less heavy tools like netcat: 
+Note that this runs a new albert instance, which is relatively heavy. Another approach is to pipe the command you want to send directly into the albert IPC socket `$HOME/.cache/albert/ipc_socket` (before v0.21: `$HOME/.cache/albert_socket`) using less heavy tools like netcat: 
 
 ```bash
-# using netcat-openbsd
-echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket  # before 0.21: $HOME/.cache/albert_socket
+# Using netcat-openbsd
+echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket
 
-# using socat
+# Using socat
 echo -n toggle | socat - $HOME/.cache/albert/ipc_socket
-````
+```
+
+Note that you have to explicitly invoke a shell if your desktop environment does not do this for you (Gnome!):
+
+```bash
+sh -c "echo -n toggle | socat - $HOME/.cache/albert/ipc_socket"
+```
 
 * [Gnome keyboard shortcuts manual](https://help.gnome.org/users/gnome-help/stable/keyboard-shortcuts-set.html.en) 
 * [KDE keyboard shortcuts manual](https://docs.kde.org/stable5/en/khelpcenter/fundamentals/shortcuts.html) 
@@ -26,3 +32,5 @@ albert show "trigger "
 ```
 
 will open the running instance and set a text. You can omit the quotation marks, but your shell may trim the spaces.
+
+
