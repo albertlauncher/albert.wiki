@@ -16,8 +16,8 @@ echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket  # before 0.21: $HOME/.cac
 echo -n toggle | socat - $HOME/.cache/albert/ipc_socket
 ````
 
-* [Gnome](https://help.gnome.org/users/gnome-help/stable/keyboard-shortcuts-set.html.en) 
-* [KDE](https://docs.kde.org/stable5/en/khelpcenter/fundamentals/shortcuts.html) 
+* [Gnome keyboard shortcuts manual](https://help.gnome.org/users/gnome-help/stable/keyboard-shortcuts-set.html.en) 
+* [KDE keyboard shortcuts manual](https://docs.kde.org/stable5/en/khelpcenter/fundamentals/shortcuts.html) 
 
 # Launch albert with trigger
 
