@@ -10,16 +10,16 @@ Note that this runs a new albert instance, which is relatively heavy. Another ap
 
 ```bash
 # Using netcat-openbsd
-echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket
+echo -n toggle | nc -U ~/.cache/albert/ipc_socket
 
 # Using socat
-echo -n toggle | socat - $HOME/.cache/albert/ipc_socket
+echo -n toggle | socat - ~/.cache/albert/ipc_socket
 ```
 
 Note that you have to explicitly invoke a shell if your desktop environment does not do this for you (Gnome!):
 
 ```bash
-sh -c "echo -n toggle | socat - $HOME/.cache/albert/ipc_socket"
+sh -c "echo -n toggle | socat - ~/.cache/albert/ipc_socket"
 ```
 
 * [Gnome keyboard shortcuts manual](https://help.gnome.org/users/gnome-help/stable/keyboard-shortcuts-set.html.en) 
