@@ -42,12 +42,13 @@ albert --platform xcb
 
 # Gnome appearance and auto dark mode
 
-Install [QGnomePlatform](https://github.com/FedoraQt/QGnomePlatform) and run albert using
+Install [QGnomePlatform](https://github.com/FedoraQt/QGnomePlatform) and run Albert using
 
 ```bash
 # Do not set QT_QPA_PLATFORMTHEME as it will propagate to launched apps
 albert --platform-theme gnome
 ```
+QGnomePlatform project is unmaintained and no longer actively developed, however there is nothing else providing a good theme and system palette support.
 
 ![Bildschirmfoto vom 2024-04-10 18-52-37](https://github.com/albertlauncher/albert/assets/3252315/7e80cf32-fd3d-4cf7-8340-852e7b089551)
 ![Bildschirmfoto vom 2024-04-10 18-52-42](https://github.com/albertlauncher/albert/assets/3252315/38cc3b6c-ad2b-46c2-b84c-2ccad32a9ad0)
