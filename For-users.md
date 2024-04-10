@@ -9,7 +9,7 @@ albert toggle
 Note that this runs a new albert instance, which is relatively heavy. Another approach is to pipe the command you want to send directly into the albert IPC socket using less heavy tools like netcat: 
 
 ```bash
-# netcat-openbsd
+# using netcat-openbsd
 echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket  # before 0.21: $HOME/.cache/albert_socket
 
 # using socat
