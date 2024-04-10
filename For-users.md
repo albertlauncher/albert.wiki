@@ -6,16 +6,18 @@ Some environments are problematic when it comes to hotkeys (Gnome, Wayland, etcâ
 albert toggle
 ```
 
-* [Gnome](https://help.gnome.org/users/gnome-help/stable/keyboard-shortcuts-set.html.en) 
-* [KDE](https://docs.kde.org/stable5/en/khelpcenter/fundamentals/shortcuts.html) 
-
-# Improve hotkey latency
-
-Note that this runs a new albert instance, which may take some time. Another approach is to pipe the command you want to send directly into the albert IPC socket using less heavy tools like netcat: 
+Note that this runs a new albert instance, which is relatively heavy. Another approach is to pipe the command you want to send directly into the albert IPC socket using less heavy tools like netcat: 
 
 ```bash
+# netcat-openbsd
 echo -n toggle | nc -U $HOME/.cache/albert/ipc_socket  # before 0.21: $HOME/.cache/albert_socket
+
+# using socat
+echo -n toggle | socat - $HOME/.cache/albert/ipc_socket
 ````
+
+* [Gnome](https://help.gnome.org/users/gnome-help/stable/keyboard-shortcuts-set.html.en) 
+* [KDE](https://docs.kde.org/stable5/en/khelpcenter/fundamentals/shortcuts.html) 
 
 # Launch albert with trigger
 
