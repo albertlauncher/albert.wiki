@@ -33,4 +33,19 @@ albert show "trigger "
 
 will open the running instance and set a text. You can omit the quotation marks, but your shell may trim the spaces.
 
+# Using xcb / Avoid Wayland
 
+```bash
+albert --platform xcb
+```
+
+# Gnome appearance and auto dark mode
+
+Install [QGnomePlatform](https://github.com/FedoraQt/QGnomePlatform) and run albert using
+
+```bash
+QT_QPA_PLATFORMTHEME=gnome albert
+```
+
+![Bildschirmfoto vom 2024-04-10 18-52-37](https://github.com/albertlauncher/albert/assets/3252315/7e80cf32-fd3d-4cf7-8340-852e7b089551)
+![Bildschirmfoto vom 2024-04-10 18-52-42](https://github.com/albertlauncher/albert/assets/3252315/38cc3b6c-ad2b-46c2-b84c-2ccad32a9ad0)
