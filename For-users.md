@@ -6,7 +6,7 @@ Some environments are problematic when it comes to hotkeys (Gnome, Wayland, etcâ
 albert toggle
 ```
 
-Note that this runs a new albert instance, which is relatively heavy. Another approach is to pipe the command you want to send directly into the albert IPC socket `$HOME/.cache/albert/ipc_socket` (before v0.21: `$HOME/.cache/albert_socket`) using less heavy tools like netcat: 
+Note that this runs a new albert instance, which is relatively heavy. Another approach is to pipe the command you want to send directly into the albert IPC socket `~/.cache/albert/ipc_socket` (before v0.21: `~/.cache/albert_socket`) using less heavy tools like netcat: 
 
 ```bash
 # Using netcat-openbsd
@@ -46,9 +46,12 @@ Install [QGnomePlatform](https://github.com/FedoraQt/QGnomePlatform). QGnomePlat
 
 ```bash
 # Do not set QT_QPA_PLATFORMTHEME as it will propagate to launched apps
-albert --platform-theme gnome
+albert --platformtheme gnome
 ```
 
-
-![Bildschirmfoto vom 2024-04-10 18-52-37](https://github.com/albertlauncher/albert/assets/3252315/7e80cf32-fd3d-4cf7-8340-852e7b089551)
-![Bildschirmfoto vom 2024-04-10 18-52-42](https://github.com/albertlauncher/albert/assets/3252315/38cc3b6c-ad2b-46c2-b84c-2ccad32a9ad0)
+<p align="center">
+<img src="https://github.com/albertlauncher/albert/assets/3252315/7e80cf32-fd3d-4cf7-8340-852e7b089551"> 
+</p>
+<p align="center">
+<img src="https://github.com/albertlauncher/albert/assets/3252315/38cc3b6c-ad2b-46c2-b84c-2ccad32a9ad0"> 
+</p>
