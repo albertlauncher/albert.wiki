@@ -12,6 +12,10 @@ QT_LOGGING_RULES='*=true' albert
 
 # Enable _all_ logs (albert + qt) with additional plugin debug info
 QT_LOGGING_RULES='*=true' QT_DEBUG_PLUGINS=1 albert
+
+# Debug DBus
+QT_LOGGING_RULES='default*=true' QDBUS_DEBUG=1 
+
 ```
 
 # Best practices
